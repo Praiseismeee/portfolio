@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Praise Chacko Manu — Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Praise Chacko Manu, a B.Tech Computer Science and Engineering student (2026–2030) at Amal Jyothi College of Engineering, Kerala, India."
+    />
+    <meta property="og:title" content="Praise Chacko Manu — Portfolio" />
+    <meta
+      property="og:description"
+      content="B.Tech CSE student at Amal Jyothi College of Engineering. Exploring Python, C, web development, and research."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#faf6ee" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Fonts: Oxanium (sleek squared-off display) + JetBrains Mono (monospaced precision) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Oxanium:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent flash of wrong theme on initial load -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("pcm-theme");
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var theme = saved === "dark" || saved === "light" ? saved : prefersDark ? "dark" : "light";
+          document.documentElement.setAttribute("data-theme", theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) {
+            meta.setAttribute("content", theme === "dark" ? "#070914" : "#faf6ee");
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
